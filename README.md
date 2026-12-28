@@ -7,4 +7,5 @@
 ## Lab Work
 - **Ms Word:** Lab Task 1
 - **Ms Excel:** Lab Task 2(1),2(2)
-- **Snap Programming:** Lab Task 3, 4(1), 4(2), 5, 6Updated from local clone.
+- **Snap Programming:** Lab Task 3, 4(1), 4(2), 5, 6
+- Updated from local clone.
